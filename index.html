@@ -78,11 +78,11 @@ const T=[
 {c:1,i:'tax',n:'算房地合一稅',s:'估算稅額、稅率與賣方實拿',go:'',u:G+'chienren-property-tax/',k:'賣方 賣屋 所得稅 自住 獲利'},
 {c:0,i:'sign',n:'簽約前檢查',s:'買賣雙方文件清單，一鍵傳給客人',go:'',u:'sign.html',k:'簽約 證件 印鑑 權狀 代書 用印 完稅 交屋 流程 地址 檢查表'},
 {c:0,i:'news',n:'看房市新聞',s:'謙仁房市週報，每週一、三、五更新',go:'打開週報',u:G+'chienren-housing-weekly/',k:'週報 政策 央行 台中 建設'},
-{c:2,i:'pc',n:'刊登 591',s:'591 快速上架，需使用電腦',go:'要用電腦操作',k:'上架 刊登 廣告',t:'591 快速上架要用電腦',b:'<p style="margin-bottom:18px">這是電腦版 Chrome 的小工具，手機不能刊登。手機上可以先看安裝和操作說明。</p>',a:'看使用說明',u:A+'77GPnBfyRXCpZTqNPE2nZa'},
-{c:3,i:'book',n:'買賣稅務與新舊制所得稅',s:'新人課程簡報',p:1,u:A+'FyrwXehYnYSys5k4As3Qxu',k:'稅 房地合一 課程 ppt'},
-{c:3,i:'book',n:'房產傳承稅務',s:'繼承與贈與簡報',p:1,u:A+'M6xNXfeJTTWprS7wy6ZVtn',k:'稅 遺產 課程 ppt'},
-{c:4,i:'play',n:'精選物件產生器教學',s:'傳物件給客人的操作步驟',p:1,u:A+'Sb3qgFJBFKaq6B2YNrmZmw',k:'說明 教育訓練 ppt'},
-{c:4,i:'play',n:'591 快速上架教學',s:'安裝與刊登的操作步驟',p:1,u:A+'WoT8yKRvmA6MGDDnepjChZ',k:'說明 教育訓練 ppt'}];
+{c:2,i:'pc',n:'刊登 591',s:'591 快速上架，需使用電腦',go:'要用電腦操作',k:'上架 刊登 廣告',t:'591 快速上架要用電腦',b:'<p style="margin-bottom:18px">這是電腦版 Chrome 的小工具，手機不能刊登。手機上可以先看安裝和操作說明。</p>',a:'看操作教學',u:A+'WoT8yKRvmA6MGDDnepjChZ'},
+{c:3,i:'book',n:'買賣稅務與新舊制所得稅',s:'新人課程簡報',u:A+'FyrwXehYnYSys5k4As3Qxu',k:'稅 房地合一 課程 ppt'},
+{c:3,i:'book',n:'房產傳承稅務',s:'繼承與贈與簡報',u:A+'M6xNXfeJTTWprS7wy6ZVtn',k:'稅 遺產 課程 ppt'},
+{c:4,i:'play',n:'精選物件產生器教學',s:'傳物件給客人的操作步驟',u:A+'Sb3qgFJBFKaq6B2YNrmZmw',k:'說明 教育訓練 ppt'},
+{c:4,i:'play',n:'591 快速上架教學',s:'安裝與刊登的操作步驟',u:A+'WoT8yKRvmA6MGDDnepjChZ',k:'說明 教育訓練 ppt'}];
 const C=['傳給客人','試算','刊登行銷','上課教材','工具操作'];
 const tile=(o,i)=>{const c=`<svg viewBox="0 0 48 48" aria-hidden="true">${ic[o.i]}</svg><span><b>${o.n}</b><small>${o.s}</small></span><svg class="ar" viewBox="0 0 18 18" aria-hidden="true"><path d="m6 3 6 6-6 6" fill="none" stroke="#a79d90" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;return o.p?`<div id="t${i}" class="wait">${c.replace(/<svg class="ar".*/,'<em>準備中</em>')}</div>`:o.t?`<button id="t${i}">${c}</button>`:`<a id="t${i}" href="${o.u}"${o.u=='sign.html'?'':' target="_blank" rel="noopener"'}>${c}</a>`};
 $('all').innerHTML=C.map((n,c)=>`<section id="c${c}"><h2>${n}</h2><div class="tools">${T.map((o,i)=>o.c==c?tile(o,i):'').join('')}</div></section>`).join('');
